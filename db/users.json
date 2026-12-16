@@ -25,6 +25,10 @@
     "username": "Zenitsu",
     "phone": "201278205911",
     "password": "135792468",
-    "createdAt": 1797403445041
+    "createdAt": 1797403445041,
+    "privacy": {
+      "phone": "hidden",
+      "lastSeen": "everyone"
+    }
   }
 }
