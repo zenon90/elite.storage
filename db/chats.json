@@ -116,6 +116,19 @@
       "replyTo": "",
       "timestamp": 1797407416286,
       "read": false
+    },
+    "msg_1797407458579_f62wn": {
+      "id": "msg_1797407458579_f62wn",
+      "from": "201278205911",
+      "to": "201117092028",
+      "text": "https://zenon90.github.io/elite",
+      "mediaUrl": "",
+      "mediaType": "",
+      "storagePath": "",
+      "viewOnce": false,
+      "replyTo": "",
+      "timestamp": 1797407458579,
+      "read": false
     }
   }
 }
