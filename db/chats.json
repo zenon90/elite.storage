@@ -102,5 +102,20 @@
       "timestamp": 1797403563159,
       "read": true
     }
+  },
+  "201117092028_201278205911": {
+    "msg_1797406288489_e5rwa": {
+      "id": "msg_1797406288489_e5rwa",
+      "from": "201278205911",
+      "to": "201117092028",
+      "text": "Gg",
+      "mediaUrl": "",
+      "mediaType": "",
+      "storagePath": "",
+      "viewOnce": false,
+      "replyTo": "",
+      "timestamp": 1797406288489,
+      "read": false
+    }
   }
 }
