@@ -19,6 +19,8 @@
     "password": "135792468",
     "createdAt": 1797406233317,
     "isEmperor": false,
-    "isViceEmperor": false
+    "isViceEmperor": false,
+    "lastSeen": 1797406270069,
+    "online": true
   }
 }
