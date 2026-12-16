@@ -17,6 +17,8 @@
     "username": "Zenitsu",
     "phone": "201278205911",
     "password": "135792468",
-    "createdAt": 1797406233317
+    "createdAt": 1797406233317,
+    "isEmperor": false,
+    "isViceEmperor": false
   }
 }
