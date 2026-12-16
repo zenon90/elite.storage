@@ -37,5 +37,18 @@
       "timestamp": 1797401476258,
       "read": false
     }
+  },
+  "201117092028__201117092028": {
+    "msg_1797401558122_rb0v8": {
+      "id": "msg_1797401558122_rb0v8",
+      "from": "201117092028",
+      "to": "201117092028",
+      "cipher": "Z0U=",
+      "mediaUrl": "",
+      "isVideo": false,
+      "forwardedFrom": "كرولو",
+      "timestamp": 1797401558122,
+      "read": false
+    }
   }
 }
