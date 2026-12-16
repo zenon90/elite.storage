@@ -11,7 +11,7 @@
       "viewOnce": false,
       "replyText": "",
       "timestamp": 1797401139557,
-      "read": false
+      "read": true
     },
     "msg_1797401150808_gvxj6": {
       "id": "msg_1797401150808_gvxj6",
@@ -24,7 +24,7 @@
       "viewOnce": false,
       "replyText": "99",
       "timestamp": 1797401150809,
-      "read": false
+      "read": true
     },
     "msg_1797401476257_btvfs": {
       "id": "msg_1797401476257_btvfs",
@@ -35,7 +35,7 @@
       "isVideo": false,
       "forwardedFrom": "كرولو",
       "timestamp": 1797401476258,
-      "read": false
+      "read": true
     }
   },
   "201117092028__201117092028": {
